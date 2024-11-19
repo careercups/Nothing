@@ -1,4 +1,4 @@
-# Mondrian
+# Nothing
 GDSC EWHA Front-End Toy Project Study
 
 ## 출결표
